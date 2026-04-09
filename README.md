@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Cricket Team
 
 Given two files `app.js` and a database file `cricketTeam.db` consisting a table `cricket_team`.
@@ -133,3 +134,12 @@ Use `npm install` to install the packages.
 **Export the express instance using the default export syntax.**
 
 **Use Common JS module syntax.**
+=======
+## Introduction to EXPRESS JS Part 3
+
+- Third-Party Packages
+  - nodemon
+- SQLite Methods
+  - get()
+  - run()
+>>>>>>> 1e86cbb776bd0e68f72788334e66434ed0cacc3e
